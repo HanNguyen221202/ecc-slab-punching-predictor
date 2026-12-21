@@ -142,15 +142,7 @@ if run_button:
         
         col_res1, col_res2 = st.columns(2)
         with col_res1:
-            MAE_error = 9.86  # Khớp với Test MAE của mô hình ANN trong Table 12
-            st.markdown(
-                f"""
-                ...
-                    <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
-                ...
-                """,
-                unsafe_allow_html=True
-            ) 
+            MAE_error = 9.86
             st.markdown(
                 f"""
                 <div style="background-color: #ffffff; padding: 20px; border-radius: 12px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); border-left: 8px solid #4da6ff; display: flex; flex-direction: column; justify-content: center; height: 100%;">
@@ -160,7 +152,7 @@ if run_button:
                     <div style="display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px;">
                         <span style="font-size: 52px; font-weight: 900; background: linear-gradient(90deg, #0f2027, #203a43, #2c5364); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">{prediction_real:.2f}</span>
                         <span style="font-size: 26px; font-weight: 800; color: #203a43;">kN</span>
-                        <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} (MAE)</span>
+                        <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
                     </div>
                     <div>
                         <span style="background-color: #e8f8f5; color: #1abc9c; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 700; box-shadow: 0 2px 5px rgba(26, 188, 156, 0.15);">
