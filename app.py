@@ -120,7 +120,6 @@ st.warning(
 )
 
 run_button = st.button("RUN PREDICTION", use_container_width=True)
-run_button = st.button("RUN PREDICTION", use_container_width=True)
 
 # ==========================================
 # 4. XỬ LÝ DỮ LIỆU & DỰ ĐOÁN (Chỉ giữ 1 khối duy nhất)
