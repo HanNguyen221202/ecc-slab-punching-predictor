@@ -146,7 +146,7 @@ if run_button:
             st.markdown(
                 f"""
                 ...
-                <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
+                    <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
                 ...
                 """,
                 unsafe_allow_html=True
