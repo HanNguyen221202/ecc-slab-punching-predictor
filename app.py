@@ -110,6 +110,16 @@ with st.expander("**INPUT PARAMETERS (Click to Expand / Collapse)**", expanded=T
         mu = st.slider("Reinforcement ratio - μ (%)", 1.227, 2.454, 1.227, step=0.001, format="%.3f")
 
 st.markdown("---")
+
+st.warning(
+    "**Applicability Note:** Although each input is bounded by its individual parameter "
+    "range from the 171-sample FE database, the dataset is not fully space-filling across "
+    "all nine variables. Some input combinations may fall outside the sampled cases despite "
+    "satisfying individual ranges; predictions for such combinations represent extrapolations "
+    "and should be interpreted with caution."
+)
+
+run_button = st.button("RUN PREDICTION", use_container_width=True)
 run_button = st.button("RUN PREDICTION", use_container_width=True)
 
 # ==========================================
@@ -133,7 +143,15 @@ if run_button:
         
         col_res1, col_res2 = st.columns(2)
         with col_res1:
-            MAE_error = 8.59 
+            MAE_error = 9.86  # Khớp với Test MAE của mô hình ANN trong Table 12
+            st.markdown(
+            f"""
+            ...
+            <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
+            ...
+            """,
+            unsafe_allow_html=True
+        ) 
             st.markdown(
                 f"""
                 <div style="background-color: #ffffff; padding: 20px; border-radius: 12px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); border-left: 8px solid #4da6ff; display: flex; flex-direction: column; justify-content: center; height: 100%;">
