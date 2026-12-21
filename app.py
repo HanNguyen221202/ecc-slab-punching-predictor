@@ -144,13 +144,13 @@ if run_button:
         with col_res1:
             MAE_error = 9.86  # Khớp với Test MAE của mô hình ANN trong Table 12
             st.markdown(
-            f"""
-            ...
-            <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
-            ...
-            """,
-            unsafe_allow_html=True
-        ) 
+                f"""
+                ...
+                <span style="font-size: 15px; font-weight: 500; color: #95a5a6; margin-left: 4px;">± {MAE_error} kN (Test MAE)</span>
+                ...
+                """,
+                unsafe_allow_html=True
+            ) 
             st.markdown(
                 f"""
                 <div style="background-color: #ffffff; padding: 20px; border-radius: 12px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); border-left: 8px solid #4da6ff; display: flex; flex-direction: column; justify-content: center; height: 100%;">
