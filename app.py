@@ -115,11 +115,7 @@ with st.expander("***INPUT PARAMETERS (Click to Expand / Collapse)***", expanded
 st.markdown("---")
 
 st.info(
-    "**Applicability Note:** Although each slider is bounded by its individual parameter "
-    "range from the 171-sample FE database, the dataset is not fully space-filling across "
-    "all nine variables. Upon prediction, the tool automatically checks whether the entered "
-    "input combination lies within the sampled parameter domain and flags unsampled "
-    "combinations as extrapolations."
+    "**Applicability Note:** Each input is checked against its own range. However, some combinations that satisfy all individual ranges may not be represented in the training database. For each prediction, the tool automatically checks whether the input combination lies within the sampled parameter domain and flags unsampled combinations as extrapolations, which should be used with caution."
 )
 
 run_button = st.button("RUN PREDICTION", use_container_width=True)
@@ -146,9 +142,9 @@ if run_button:
         if is_extrapolation:
             st.warning(
                 f"**Extrapolation Warning:** Although each input satisfies its individual range, "
-                f"this parameter combination falls outside the sampled configurations in the "
+                f"this parameter combination falls outside the sampled parameter domain of the "
                 f"171-sample FE database (normalized nearest-neighbor distance d = {min_dist:.3f} > "
-                f"{ad_threshold:.3f}). The predicted punching shear capacity represents an "
+                f"{ad_threshold:.3f}). The predicted punching shear capacity is therefore an "
                 f"extrapolation and should be interpreted with caution."
             )
         else:
